@@ -1,5 +1,5 @@
-# PowerWash Simulator VR Mod
-A mod for the original PowerWash Simulator, aimed to be a better alternative than the official version that was a Quest exclusive (and has since been discontinued).
+# PowerWash Simulator PCVR Mod
+A mod for the original PowerWash Simulator, aimed to be a better alternative than the official version that was a Quest exclusive (and has since been discontinued), on PCVR.
 
 ## A VR Mod for the 2nd game can be found [here](https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod)
 
@@ -46,7 +46,7 @@ image
 - Much much more!
 
 # Install
-Grab the latest [Release](https://github.com/Minibattle/PowerWash-Simulator-VR-Mod/releases) and run the "install.cmd". That's it!
+Grab the latest [Release](https://github.com/Minibattle/PowerWash-Simulator-PCVR-Mod/releases) and run the "install.cmd". That's it!
 <br>
 <br>
 If you'd like to manually install the mod and are familiar with melonloader mods, you can also just grab the dll and the unity plugins included in the manual install zip.

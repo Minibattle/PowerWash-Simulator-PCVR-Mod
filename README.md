@@ -18,7 +18,7 @@ image
 ## Multiplayer Syncing
 All interactions sync and appear amongst other players who have the mod. You can see them grab their backpack, attachments, or if they're left handed. Players with the mod who aren't in VR can still see these things as well. 
 
-<img width="800" height="450" alt="multiplayer" src="https://github.com/user-attachments/assets/40bdda1a-f88d-4367-b802-bfbe0aa2773b" />
+image
 
 ## Physical Dirt Scanning
 Hold your offhand up to your head and click trigger to scan for dirt.

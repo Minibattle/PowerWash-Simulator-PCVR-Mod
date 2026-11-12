@@ -6,12 +6,13 @@ A mod for the original PowerWash Simulator, aimed to be a better alternative tha
 ## Nozzle Belt
 A belt appears on your hip with grabbable nozzles that can be attached physically, just like in the official port. You can even throw them now!
 
-image
+<img width="800" height="450" alt="ezgif com-video-to-gif-converter (1)" src="https://github.com/user-attachments/assets/db206ddc-3c2c-4986-9e50-3e41987ee32d" />
+
 
 ## Washer Backpack
 A backpack is located over your offhand shoulder. Inside you can change your washer, nozzle, and extension by physically interacting with it.
 
-image
+<img width="800" height="450" alt="ezgif com-video-to-gif-converter (2)" src="https://github.com/user-attachments/assets/927aa1ff-fee6-481c-8958-941385b609a4" />
 
 
 ## Multiplayer Syncing
@@ -22,14 +23,13 @@ image
 ## Physical Dirt Scanning
 Hold your offhand up to your head and click trigger to scan for dirt.
 
-image
+<img width="800" height="450" alt="ezgif com-video-to-gif-converter (4)" src="https://github.com/user-attachments/assets/f01900e9-9c25-4794-a715-f643d8662b22" />
 
 
 ## Finger Tracking and Steam Frame Support
 There's full individual finger tracking and a custom control configuration to take advantage of the steam frame. There's also control preset's in the settings for other headsets.
 
-image
-
+<img width="800" height="450" alt="ezgif com-video-to-gif-converter (3)" src="https://github.com/user-attachments/assets/f1db547e-bcd3-4101-bcd3-992534fd22ce" />
 
 
 # Other Features

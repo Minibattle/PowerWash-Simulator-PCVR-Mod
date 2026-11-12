@@ -1,6 +1,9 @@
 # PowerWash Simulator PCVR Mod
-A mod for the original PowerWash Simulator, aimed to be a better alternative than the official version that was a Quest exclusive (and has since been discontinued).
 ## A VR Mod for the 2nd game can be found [here](https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod)
+
+<img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/27d66d4c-677a-45b2-aaca-b796c90cb745" />
+
+A mod for the original PowerWash Simulator, aimed to be a better alternative than the official version that was a Quest exclusive (and has since been discontinued).
 
 # Main Features
 ## Nozzle Belt

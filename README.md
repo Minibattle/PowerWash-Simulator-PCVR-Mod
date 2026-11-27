@@ -53,6 +53,9 @@ Grab the latest [Release](https://github.com/Minibattle/PowerWash-Simulator-PCVR
 <br>
 If you'd like to manually install the mod and are familiar with melonloader mods, you can also just grab the dll and the unity plugins included in the manual install zip.
 
+# Known Issues
+The base game's multiplayer is quite buggy and this mod does not aim to fix that. Because of this you may experience some general jank while in multiplayer. None of it should be related to VR implementations. If any of it relates to the mod, I'll happily fix it, but just bare in mind somethings would be very complicated as the root of the problems are the game itself.
+
 ## AI Use
 - This mod was built with a lot of help from AI. There is absolutely ZERO AI generated art, sounds, assets, or visuals.
 - AI (Claude by Anthropic): wrote most of the code and ran automated tests in the game.

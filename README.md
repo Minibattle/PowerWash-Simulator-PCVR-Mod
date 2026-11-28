@@ -48,7 +48,7 @@ There's full individual finger tracking and a custom control configuration to ta
 - Much much more!
 
 # Easy Install
-- Grab the latest [Release](https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod/releases) and run the "install.cmd". That's it!
+- Grab the latest [Release](https://github.com/Minibattle/PowerWash-Simulator-PCVR-Mod/releases) and run the "install.cmd". That's it!
 
 - If you'd like to manually install the mod and are familiar with melonloader mods, you can also just grab the dll and the unity plugins included in the manual install zip.
 

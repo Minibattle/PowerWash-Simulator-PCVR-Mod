@@ -3,7 +3,7 @@
 
 <img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/27d66d4c-677a-45b2-aaca-b796c90cb745" />
 
-A mod for the original PowerWash Simulator, aimed to be a better alternative than the official version that was a Quest exclusive (and has since been discontinued).
+A mod for the original [PowerWash Simulator](https://store.steampowered.com/app/1290000/PowerWash_Simulator/), aimed to be a better alternative than the official version that was a Quest exclusive (and has since been discontinued).
 
 # Main Features
 ## Nozzle Belt
@@ -47,11 +47,14 @@ There's full individual finger tracking and a custom control configuration to ta
 - Character cosmetics refelct on your hands
 - Much much more!
 
-# Install
-Grab the latest [Release](https://github.com/Minibattle/PowerWash-Simulator-PCVR-Mod/releases) and run the "install.cmd". That's it!
-<br>
-<br>
-If you'd like to manually install the mod and are familiar with melonloader mods, you can also just grab the dll and the unity plugins included in the manual install zip.
+# Easy Install
+- Grab the latest [Release](https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod/releases) and run the "install.cmd". That's it!
+
+- If you'd like to manually install the mod and are familiar with melonloader mods, you can also just grab the dll and the unity plugins included in the manual install zip.
+
+- [<img width="25" height="25" alt="Steam_icon_logo svg (1)" src="https://github.com/user-attachments/assets/8dc9ccc8-aab6-4a25-ae78-327dc001f86b" />](https://store.steampowered.com/app/1290000/PowerWash_Simulator/) This is a mod for the Steam version of the game. Other storefronts are untested and may not work. Buy the game [here](https://store.steampowered.com/app/1290000/PowerWash_Simulator/)
+
+- If someone is willing to test/get me access to other storefront versions, I'd love to port the mod 
 
 # Known Issues
 The base game's multiplayer is quite buggy and this mod does not aim to fix that. Because of this you may experience some general jank while in multiplayer. None of it should be related to VR implementations. If any of it relates to the mod, I'll happily fix it, but just bare in mind somethings would be very complicated as the root of the problems are the game itself.

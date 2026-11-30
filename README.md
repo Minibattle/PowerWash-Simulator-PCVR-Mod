@@ -1,7 +1,9 @@
 # PowerWash Simulator PCVR Mod
 ## A VR Mod for the 2nd game can be found [here](https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod)
 
-<img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/27d66d4c-677a-45b2-aaca-b796c90cb745" />
+## Watch the trailer [here](https://youtu.be/oPRJaoDMTzQ)
+
+[<img width="2559" height="1439" alt="Screenshot 2026-11-30 160842" src="https://github.com/user-attachments/assets/0fc48702-e069-402e-b49e-8d250070bbe5" />](https://youtu.be/oPRJaoDMTzQ)
 
 A mod for the original [PowerWash Simulator](https://store.steampowered.com/app/1290000/PowerWash_Simulator/), aimed to be a better alternative than the official version that was a Quest exclusive (and has since been discontinued).
 
@@ -21,7 +23,7 @@ A backpack is located over your offhand shoulder. Inside you can change your was
 ## Multiplayer Syncing
 All interactions sync and appear amongst other players who have the mod. You can see them grab their backpack, attachments, or if they're left handed. Players with the mod who aren't in VR can still see these things as well. 
 
-image
+<img width="800" height="450" alt="2026-11-3012-30-42-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/916cf361-8284-4c31-a0a7-029bcbc717b9" />
 
 ## Physical Dirt Scanning
 Hold your offhand up to your head and click trigger to scan for dirt.
@@ -57,7 +59,7 @@ There's full individual finger tracking and a custom control configuration to ta
 - If someone is willing to test/get me access to other storefront versions, I'd love to port the mod 
 
 # Known Issues
-The base game's multiplayer is quite buggy and this mod does not aim to fix that. Because of this you may experience some general jank while in multiplayer. None of it should be related to VR implementations. If any of it relates to the mod, I'll happily fix it, but just bare in mind somethings would be very complicated as the root of the problems are the game itself.
+The base game's multiplayer is quite buggy and this mod does not aim to fix that. Because of this, you may experience some general jank while in multiplayer (mainly with grabbable objects). None of it should be related to VR implementations. If any of it relates to the mod, I'll happily fix it, but just bare this in mind.
 
 ## AI Use
 - This mod was built with a lot of help from AI. There is absolutely ZERO AI generated art, sounds, assets, or visuals.

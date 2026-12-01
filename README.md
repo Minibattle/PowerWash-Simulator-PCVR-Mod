@@ -21,7 +21,7 @@ A backpack is located over your offhand shoulder. Inside you can change your was
 
 
 ## Multiplayer Syncing
-All interactions sync and appear amongst other players who have the mod. You can see them grab their backpack, attachments, or if they're left handed. Players with the mod who aren't in VR can still see these things as well. 
+All interactions sync and appear amongst other players who have the mod. You can see them grab their backpack, attachments, or if they're left handed. Players with the mod who aren't in VR can still see these things as well.  There's limited support for players without the mod as well.
 
 <img width="800" height="450" alt="2026-11-3012-30-42-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/916cf361-8284-4c31-a0a7-029bcbc717b9" />
 

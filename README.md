@@ -1,9 +1,9 @@
 # PowerWash Simulator PCVR Mod
 ## A VR Mod for the 2nd game can be found [here](https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod)
 
-## Watch the trailer [here](https://youtu.be/oPRJaoDMTzQ)
+## Watch the trailer [here](https://youtu.be/DDx9Xmmjb_s)
 
-[<img width="2559" height="1439" alt="Screenshot 2026-11-30 160842" src="https://github.com/user-attachments/assets/0fc48702-e069-402e-b49e-8d250070bbe5" />](https://youtu.be/oPRJaoDMTzQ)
+[<img width="2559" height="1439" alt="Screenshot 2026-11-30 160842" src="https://github.com/user-attachments/assets/0fc48702-e069-402e-b49e-8d250070bbe5" />](https://youtu.be/DDx9Xmmjb_s)
 
 A mod for the original [PowerWash Simulator](https://store.steampowered.com/app/1290000/PowerWash_Simulator/), aimed to be a better alternative than the official version that was a Quest exclusive (and has since been discontinued).
 
